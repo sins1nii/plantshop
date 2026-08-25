@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ตะกร้าสินค้า - Plant Shop</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🌿 Plant Shop</div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar-links" id="navbarLinks">
+      <li><a href="/home.html">Home</a></li>
+      <li><a href="/shop.html">Shop</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+      <li><a href="/cart.html">Cart</a></li>
+      <li class="navbar-user">
+        <span id="welcomeText">Welcome, ...</span>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="cart-page">
+    <h1 class="page-title">ตะกร้าสินค้า</h1>
+    <div id="message" class="message"></div>
+
+    <!-- รายการสินค้าในตะกร้า: JS จะเติมจาก localStorage -->
+    <div class="cart-list" id="cartList"></div>
+
+    <div class="cart-summary" id="cartSummary" style="display:none;">
+      <div class="cart-total-row">
+        <span>ยอดรวมทั้งหมด</span>
+        <span id="cartTotal">฿0</span>
+      </div>
+      <button class="btn-primary" id="checkoutBtn">ดำเนินการชำระเงิน</button>
+    </div>
+  </section>
+
+  <!-- ===== Checkout Modal (fake payment UI) ===== -->
+  <div class="modal-overlay" id="checkoutModal" style="display:none;">
+    <div class="modal-box">
+      <h2>สรุปคำสั่งซื้อ</h2>
+      <div id="orderSummaryList" class="order-summary-list"></div>
+      <div class="cart-total-row">
+        <span>ยอดชำระทั้งหมด</span>
+        <span id="modalTotal">฿0</span>
+      </div>
+
+      <!-- สถานะก่อนกดจ่ายเงิน -->
+      <div id="payStep">
+        <button class="btn-primary" id="payNowBtn">PAY NOW</button>
+        <button class="btn-secondary" id="cancelCheckoutBtn">ยกเลิก</button>
+      </div>
+
+      <!-- สถานะหลังจ่ายเงินสำเร็จ -->
+      <div id="successStep" style="display:none;">
+        <p class="payment-success">✅ Payment Successful</p>
+        <button class="btn-primary" id="backToShopBtn">กลับไปเลือกซื้อสินค้าต่อ</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/navbar.js"></script>
+  <script src="/js/cart-utils.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>

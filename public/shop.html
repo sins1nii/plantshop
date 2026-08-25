@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ร้านค้า - Plant Shop</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🌿 Plant Shop</div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar-links" id="navbarLinks">
+      <li><a href="/home.html">Home</a></li>
+      <li><a href="/shop.html">Shop</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+      <li><a href="/cart.html">Cart</a></li>
+      <li class="navbar-user">
+        <span id="welcomeText">Welcome, ...</span>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="shop-page">
+    <h1 class="page-title">ต้นไม้ทั้งหมด</h1>
+    <div id="message" class="message"></div>
+
+    <!-- product-grid จะถูกเติมด้วย JS จากข้อมูลใน MongoDB (ไม่ hardcode) -->
+    <div class="product-grid" id="productGrid">
+      <p class="loading-text">กำลังโหลดสินค้า...</p>
+    </div>
+  </section>
+
+  <script src="/js/navbar.js"></script>
+  <script src="/js/cart-utils.js"></script>
+  <script src="/js/shop.js"></script>
+</body>
+</html>

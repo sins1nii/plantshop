@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Plant Shop</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🌿 Plant Shop <span class="admin-badge">ADMIN</span></div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar-links" id="navbarLinks">
+      <li><a href="/home.html">ดูหน้าร้าน</a></li>
+      <li class="navbar-user">
+        <span id="welcomeText">Welcome, ...</span>
+        <button class="btn-logout" id="logoutBtn">ออกจากระบบ</button>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="admin-page">
+    <h1 class="page-title">Admin Dashboard</h1>
+    <div id="message" class="message"></div>
+
+    <div class="admin-tabs">
+      <button class="admin-tab-btn active" data-tab="products">จัดการสินค้า</button>
+      <button class="admin-tab-btn" data-tab="users">รายการผู้ใช้</button>
+      <button class="admin-tab-btn" data-tab="orders">รายการคำสั่งซื้อ</button>
+    </div>
+
+    <!-- ===== TAB: PRODUCTS ===== -->
+    <div class="admin-tab-content" id="tab-products">
+      <div class="admin-toolbar">
+        <button class="btn-primary btn-add" id="addProductBtn">+ เพิ่มสินค้าใหม่</button>
+      </div>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>รูป</th><th>ชื่อ</th><th>ราคา</th><th>หมวดหมู่</th><th>สต็อก</th><th>จัดการ</th>
+          </tr>
+        </thead>
+        <tbody id="productsTableBody">
+          <tr><td colspan="6">กำลังโหลด...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ===== TAB: USERS ===== -->
+    <div class="admin-tab-content" id="tab-users" style="display:none;">
+      <table class="admin-table">
+        <thead>
+          <tr><th>Username</th><th>ชื่อที่แสดง</th><th>สมัครเมื่อ</th></tr>
+        </thead>
+        <tbody id="usersTableBody">
+          <tr><td colspan="3">กำลังโหลด...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ===== TAB: ORDERS ===== -->
+    <div class="admin-tab-content" id="tab-orders" style="display:none;">
+      <table class="admin-table">
+        <thead>
+          <tr><th>ผู้สั่งซื้อ</th><th>รายการสินค้า</th><th>ยอดรวม</th><th>วันที่สั่งซื้อ</th></tr>
+        </thead>
+        <tbody id="ordersTableBody">
+          <tr><td colspan="4">กำลังโหลด...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===== Modal: Add / Edit Product ===== -->
+  <div class="modal-overlay" id="productModal" style="display:none;">
+    <div class="modal-box">
+      <h2 id="productModalTitle">เพิ่มสินค้าใหม่</h2>
+      <form id="productForm">
+        <input type="hidden" id="productId">
+        <div class="form-group">
+          <label for="p-name">ชื่อสินค้า</label>
+          <input type="text" id="p-name" required>
+        </div>
+        <div class="form-group">
+          <label for="p-price">ราคา (บาท)</label>
+          <input type="number" id="p-price" min="0" required>
+        </div>
+        <div class="form-group">
+          <label for="p-description">รายละเอียด</label>
+          <input type="text" id="p-description" required>
+        </div>
+        <div class="form-group">
+          <label for="p-category">หมวดหมู่</label>
+          <input type="text" id="p-category" required>
+        </div>
+        <div class="form-group">
+          <label for="p-stock">สต็อก</label>
+          <input type="number" id="p-stock" min="0" required>
+        </div>
+        <div class="form-group">
+          <label for="p-image">Path รูปภาพ (เช่น /images/monstera.jpg)</label>
+          <input type="text" id="p-image" required>
+        </div>
+        <button type="submit" class="btn-primary">บันทึก</button>
+        <button type="button" class="btn-secondary" id="cancelProductBtn">ยกเลิก</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/navbar.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก - Plant Shop</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar">
+    <div class="logo">🌿 Plant Shop</div>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="navbar-links" id="navbarLinks">
+      <li><a href="/home.html">Home</a></li>
+      <li><a href="/shop.html">Shop</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+      <li><a href="/cart.html">Cart</a></li>
+      <li class="navbar-user">
+        <span id="welcomeText">Welcome, ...</span>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO / VIDEO SECTION ========== -->
+  <section class="hero">
+    <!--
+      วิดีโอพื้นหลัง: ตอนนี้ยังไม่มีไฟล์จริง
+      ให้เอาไฟล์วิดีโอไปวางที่ public/videos/home.mp4 แล้ววิดีโอจะเล่นเองอัตโนมัติ
+      ถ้ายังไม่มีไฟล์ จะเห็นแค่พื้นหลังสีเขียวเข้ม (ไม่ error ไม่พังหน้าเว็บ)
+    -->
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="/videos/video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h1>เติมความสดชื่นให้บ้านคุณ</h1>
+      <p>ต้นไม้คุณภาพ คัดสรรมาเพื่อคนรักธรรมชาติ</p>
+      <a href="shop.html" class="btn-shop-now" style="text-decoration: none;">SHOP NOW</a>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT US ========== -->
+  <section class="about-section">
+    <h2>เรื่องราวของเรา</h2>
+    <p>
+      Plant Shop เริ่มต้นจากความหลงใหลในต้นไม้และพื้นที่สีเขียว
+      เราเชื่อว่าต้นไม้ทุกต้นมีชีวิตและเรื่องราวของตัวเอง
+      จึงตั้งใจคัดสรรต้นไม้คุณภาพจากแหล่งปลูกที่เชื่อถือได้
+      ส่งตรงถึงมือคุณด้วยการดูแลอย่างพิถีพิถัน
+    </p>
+    <p>
+      ไม่ว่าคุณจะเพิ่งเริ่มต้นปลูกต้นไม้ หรือเป็นนักสะสมมือโปร
+      เรามีต้นไม้ที่เหมาะกับทุกไลฟ์สไตล์และทุกพื้นที่ในบ้านของคุณ
+    </p>
+  </section>
+
+  <script src="/js/navbar.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

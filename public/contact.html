@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อเรา - Plant Shop</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    .member-card {
+      transition: transform 0.5s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .member-card:hover {
+      transform: translateY(-5px);
+      border-color: #2e7d32;
+      box-shadow: 0 0 0 2px #2e7d32;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🌿 Plant Shop</div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar-links" id="navbarLinks">
+      <li><a href="/home.html">Home</a></li>
+      <li><a href="/shop.html">Shop</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+      <li><a href="/cart.html">Cart</a></li>
+      <li class="navbar-user">
+        <span id="welcomeText">Welcome, ...</span>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="contact-page">
+    <h1 class="page-title">ทีมผู้จัดทำ</h1>
+    <p class="page-subtitle">โปรเจกต์นี้จัดทำโดยนักศึกษา 3 คน</p>
+
+    <!--
+      TODO: แก้ไขข้อมูลสมาชิกจริงตรงนี้ทีหลัง
+      แต่ละการ์ด = 1 คน แก้แค่ข้อความในนี้ ไม่ต้องแตะ CSS/JS
+    -->
+    <div class="member-grid">
+      <div class="member-card">
+        <div class="member-avatar"><img src="/images/DRBOKI.png" alt="รูปสมาชิก" style="width: 70%; height: 70%; max-width: 70%; max-height: 70%; object-fit: cover; display: block; border-radius: 50%; margin: auto;"></div>
+        <h3>กมลวิช วรรณวงษ์</h3>
+        <p class="member-role">รหัสนศ. : 6840010163</p>
+        <p class="member-role">หน้าที่รับผิดชอบ: Full-Stack Development</p>
+        <p class="member-contact">contact1@example.com</p>
+      </div>
+
+      <div class="member-card">
+        <div class="member-avatar"><img src="/images/peem.png" alt="รูปสมาชิก" style="width: 70%; height: 70%; max-width: 70%; max-height: 70%; object-fit: cover; display: block; border-radius: 50%; margin: auto;"></div>
+        <h3>ชนิตว์นันท์ เกษมทรง</h3>
+        <p class="member-role">รหัสนศ. : 6840010164</p>
+        <p class="member-role">หน้าที่รับผิดชอบ: Backend Development</p>
+        <p class="member-contact">contact2@example.com</p>
+      </div>
+
+      <div class="member-card">
+        <div class="member-avatar"><img src="/images/fank.png" alt="รูปสมาชิก" style="width: 70%; height: 70%; max-width: 70%; max-height: 70%; object-fit: cover; display: block; border-radius: 50%; margin: auto;"></div>
+        <h3>ธวัชชัย แสงดารา</h3>
+        <p class="member-role">รหัสนศ. : 6840010165</p>
+        <p class="member-role">หน้าที่รับผิดชอบ: Database & Design</p>
+        <p class="member-contact">contact3@example.com</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="/js/navbar.js"></script>
+  <script src="/js/contact.js"></script>
+</body>
+</html>
